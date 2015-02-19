@@ -1,0 +1,1 @@
+Welcometothe holy-ghost wiki!
